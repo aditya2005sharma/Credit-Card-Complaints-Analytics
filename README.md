@@ -173,4 +173,4 @@ Data Cleaning | Data Transformation | Data Modelling | DAX | Power BI | KPI Repo
 
 BBA Finance Graduate | Aspiring Data Analyst
 
-[LinkedIn]((https://www.linkedin.com/in/aditya-sharma-511515319/)) | [GitHub](https://github.com/aditya2005sharma)
+[LinkedIn](https://www.linkedin.com/in/aditya-sharma-511515319/) | [GitHub](https://github.com/aditya2005sharma)
