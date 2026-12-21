@@ -159,9 +159,10 @@ Summarises key analytical findings and translates them into actionable recommend
 
 | File | Description |
 |---|---|
-| [Power BI Dashboard](Credit_Card_Complaints_Analytics.pbix) | Complete interactive Power BI project |
-| [PDF Report](Credit_Card_Complaints_Report.pdf) | Four-page dashboard report |
-| [Dashboard Screenshots](Screenshots/) | Individual dashboard previews |
+| [Download Power BI Dashboard](./Credit_Card_Complaints_Analytics.pbix?raw=true) | Complete interactive Power BI project |
+| [View PDF Report](./Credit_Card_Complaints_Report.pdf) | Complete four-page dashboard report |
+| [Download PDF Report](./Credit_Card_Complaints_Report.pdf?raw=true) | Downloadable PDF report |
+| [Dashboard Screenshots](./Screenshots/) | Individual dashboard previews |
 
 ## Skills Demonstrated
 
